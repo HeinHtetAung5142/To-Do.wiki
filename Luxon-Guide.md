@@ -14,15 +14,22 @@ You can also include Luxon in your project by adding the following script tag to
 ```
 
 ## Creating Dates and Times
-There are several ways to create dates and times using Luxon. You can create a new date or time by calling the DateTime constructor and passing in a date string or an object with the date and time information.
+There are several ways to create dates and times using Luxon. You can create a new date or time by calling the DateTime constructor and passing in a date string or an object with the date and time information. Additionally, you can also simply get the current time.
 
+### Get Current Date and Time
+To get the current date and time, you can use the following code:
+
+```javascript
+const now = DateTime.now();
+```
+### Parse from ISO 8061
 For example, to create a date and time for January 1, 2022 at 12:00 PM, you can use the following code:
 
 ```javascript
 const date = DateTime.fromISO("2022-01-01T12:00:00");
 You can also create a date and time by passing an object with the year, month, and day information:
 ```
-
+### Create from Object
 ```javascript
 const date = DateTime.fromObject({ year: 2022, month: 1, day: 1 });
 ```
@@ -92,4 +99,43 @@ You can use the toFormat method to format a duration as a string, similar to how
 const duration = Duration.fromObject({ hours: 1, minutes: 30 });
 const formattedDuration = duration.toFormat("h [hours] m [minutes]"); // "1 hours 30 minutes"
 ```
-I hope this guide has been helpful in getting started with Luxon. For more information, you can refer to the Luxon documentation at https://moment.github.io/luxon/.
+## Time Zones
+Luxon allows you to work with dates and times in different time zones by using the setZone method. This method takes a time zone identifier as an argument, such as "Europe/Paris" or "Asia/Tokyo".
+
+For example, to set the time zone of a date and time to Paris, you can use the following code:
+
+```javascript
+const date = DateTime.fromISO("2022-01-01T12:00:00");
+const dateInParis = date.setZone("Europe/Paris");
+```
+You can also use the toLocal and toUTC methods to convert a date and time to the local time zone or UTC, respectively.
+
+## Locales
+Luxon allows you to customize the formatting of dates and times based on a specific locale. You can set the default locale for your application by calling the Settings.defaultLocale method and passing in a locale code.
+
+For example, to set the default locale to French, you can use the following code:
+
+```javascript
+Settings.defaultLocale = "fr";
+```
+You can also specify a locale when formatting a date or time by passing it as the second argument to the toFormat method.
+
+For example, to format a date and time in French, you can use the following code:
+
+```javascript
+const date = DateTime.fromISO("2022-01-01T12:00:00");
+const formattedDate = date.toFormat("LLLL d, yyyy", "fr"); // "1er janvier 2022"
+```
+## Immutability
+One of the key features of Luxon is that it uses an immutable data model, which means that all operations on dates and times return new instances rather than modifying the original object. This can be helpful for avoiding unintended side effects in your code.
+
+For example, consider the following code:
+
+```javascript
+const date = DateTime.fromISO("2022-01-01T12:00:00");
+const newDate = date.set({ year: 2023 });
+
+console.log(date.year); // 2022
+console.log(newDate.year); // 2023
+```
+In this example, the set method returns a new instance of DateTime with the year set to 2023, but the original date object is unchanged.
