@@ -1,7 +1,7 @@
 # Luxon: A Guide
 Luxon is a JavaScript library for working with dates and times. It provides a simple, immutable interface for creating, parsing, manipulating, and formatting dates and times. Here is a guide on how to use Luxon:
 
-Installation
+# Installation
 To use Luxon in your project, you can install it via npm by running the following command:
 
 ```javascript
