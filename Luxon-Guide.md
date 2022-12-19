@@ -1,5 +1,7 @@
 # Luxon: A Guide
-Luxon is a JavaScript library for working with dates and times. It provides a simple, immutable interface for creating, parsing, manipulating, and formatting dates and times. Here is a guide on how to use Luxon:
+Luxon is a powerful JavaScript library for working with dates and times. It provides a simple, yet comprehensive set of functions for manipulating dates and times, and is widely used in both front-end and back-end applications. 
+
+In this guide, we will provide a comprehensive overview of Luxon, including its features and capabilities, as well as some best practices for using it in any setting.
 
 ## Installation
 To use Luxon in your project, you can install it via npm by running the following command:
@@ -47,7 +49,7 @@ Luxon also provides several methods for parsing common date and time formats, su
 const date = DateTime.fromISO("2022-01-01T12:00:00");
 ```
 ## Manipulating Dates and Times
-Luxon provides several methods for manipulating dates and times. You can use the plus method to add a duration to a date and time, and the minus method to subtract a duration.
+Luxon provides several methods for manipulating dates and times. You can use the `plus()` method to add a duration to a date and time, and the minus method to subtract a duration.
 
 For example, to add one month to a date and time, you can use the following code:
 
