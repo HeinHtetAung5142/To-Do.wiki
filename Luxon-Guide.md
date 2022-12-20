@@ -141,3 +141,15 @@ console.log(date.year); // 2022
 console.log(newDate.year); // 2023
 ```
 In this example, the set method returns a new instance of DateTime with the year set to 2023, but the original date object is unchanged.
+
+## Good Practices
+1. Use the correct time zone: Make sure to specify the correct time zone when creating a Luxon DateTime object, as the time zone can affect how the date and time are represented. You can use the setZone method to set the time zone for a DateTime object.
+
+2. Use the right format for input and output: Luxon provides several methods for formatting dates and times, such as toISO, toISODate, and toISOTime. Choose the appropriate method for the format you need, and use the toFormat method to specify a custom format if necessary.
+
+3. Handle daylight saving time correctly: Luxon handles daylight saving time automatically, but it's important to be aware of how it can affect the representation of dates and times. You can use the isInDST method to determine if a DateTime object is in daylight saving time.
+
+4. Use the right methods for arithmetic and comparison: Luxon provides a number of methods for performing arithmetic and comparison on DateTime objects, such as plus, minus, and isBefore. Choose the appropriate method for the operation you need to perform.
+
+5. Test your code: As with any code, it's important to test your Luxon code to ensure that it's working correctly. You can use the .toString() method to print out the DateTime object and verify that it's correct.
+
