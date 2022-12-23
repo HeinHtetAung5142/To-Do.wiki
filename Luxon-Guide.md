@@ -18,6 +18,17 @@ You can also include Luxon in your project by adding the following script tag to
 ## Creating Dates and Times
 There are several ways to create dates and times using Luxon. You can create a new date or time by calling the DateTime constructor and passing in a date string or an object with the date and time information. Additionally, you can also simply get the current time.
 
+DateTime in Luxon is a class that represents a specific point in time, similar to a timestamp. It provides a number of methods for manipulating and formatting dates and times.
+
+Here's an example of how to create a DateTime object in Luxon:
+
+```javascript
+import { DateTime } from 'luxon';
+
+const now = DateTime.local();  // create a DateTime object for the current date and time
+const birthday = DateTime.fromObject({year: 1995, month: 3, day: 14});  // create a DateTime object for March 14, 1995
+```
+
 ### Get Current Date and Time
 To get the current date and time, you can use the following code:
 
