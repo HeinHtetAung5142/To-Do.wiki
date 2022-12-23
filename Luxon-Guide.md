@@ -29,6 +29,19 @@ const now = DateTime.local();  // create a DateTime object for the current date 
 const birthday = DateTime.fromObject({year: 1995, month: 3, day: 14});  // create a DateTime object for March 14, 1995
 ```
 
+You can use methods like plus(), minus(), and set() to manipulate the date and time represented by a DateTime object. For example:
+
+```javascript
+const nextWeek = now.plus({weeks: 1});  // add one week to the current date and time
+const lastMonth = birthday.minus({months: 1});  // subtract one month from March 14, 1995
+const newYear = now.set({month: 1, day: 1});  // set the date to January 1st of the current year
+```
+You can also use methods like toFormat() and toLocaleString() to convert a DateTime object to a string in a specific format or using the conventions of a particular locale. For example:
+
+```javascript
+console.log(now.toFormat('yyyy-LL-dd HH:mm:ss'));  // outputs the current date and time in the format "2022-12-23 16:30:00"
+console.log(birthday.toLocaleString(DateTime.DATE_FULL));  // outputs the date "March 14, 1995" using the full date format for the current locale
+```
 ### Get Current Date and Time
 To get the current date and time, you can use the following code:
 
