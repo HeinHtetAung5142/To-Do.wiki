@@ -40,9 +40,10 @@ For example, to create a date and time for January 1, 2022 at 12:00 PM, you can 
 
 ```javascript
 const date = DateTime.fromISO("2022-01-01T12:00:00");
-You can also create a date and time by passing an object with the year, month, and day information:
 ```
 ### Create from Object
+You can also create a date and time by passing an object with the year, month, and day information:
+
 ```javascript
 const date = DateTime.fromObject({ year: 2022, month: 1, day: 1 });
 ```
