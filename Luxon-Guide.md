@@ -16,8 +16,6 @@ You can also include Luxon in your project by adding the following script tag to
 ```
 
 ## Creating Dates and Times
-There are several ways to create dates and times using Luxon. You can create a new date or time by calling the DateTime constructor and passing in a date string or an object with the date and time information. Additionally, you can also simply get the current time.
-
 DateTime in Luxon is a class that represents a specific point in time, similar to a timestamp. It provides a number of methods for manipulating and formatting dates and times.
 
 Here's an example of how to create a DateTime object in Luxon:
@@ -28,20 +26,8 @@ import { DateTime } from 'luxon';
 const now = DateTime.local();  // create a DateTime object for the current date and time
 const birthday = DateTime.fromObject({year: 1995, month: 3, day: 14});  // create a DateTime object for March 14, 1995
 ```
+There are also several other ways to create dates and times using Luxon. You can create a new date or time by calling the DateTime constructor and passing in a date string or an object with the date and time information. Additionally, you can also simply get the current time.
 
-You can use methods like plus(), minus(), and set() to manipulate the date and time represented by a DateTime object. For example:
-
-```javascript
-const nextWeek = now.plus({weeks: 1});  // add one week to the current date and time
-const lastMonth = birthday.minus({months: 1});  // subtract one month from March 14, 1995
-const newYear = now.set({month: 1, day: 1});  // set the date to January 1st of the current year
-```
-You can also use methods like toFormat() and toLocaleString() to convert a DateTime object to a string in a specific format or using the conventions of a particular locale. For example:
-
-```javascript
-console.log(now.toFormat('yyyy-LL-dd HH:mm:ss'));  // outputs the current date and time in the format "2022-12-23 16:30:00"
-console.log(birthday.toLocaleString(DateTime.DATE_FULL));  // outputs the date "March 14, 1995" using the full date format for the current locale
-```
 ### Get Current Date and Time
 To get the current date and time, you can use the following code:
 
